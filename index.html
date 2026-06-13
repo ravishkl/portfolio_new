@@ -1,0 +1,632 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+  
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    
+    <script
+      src="https://kit.fontawesome.com/e96d397096.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+      <!-- <script src="./js/preloader.js"></script> -->
+        
+   
+    
+    <link
+    href="https://fonts.googleapis.com/css2?family=Dosis:wght@200;300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./css/test.css">
+    <link rel="stylesheet" href="./css/main.css" />
+    
+    <title>Ryan Unruh | Developer</title>
+  </head>
+  <body>
+    
+
+    <header id="header-home" class="fade-scroll pimg1">
+   
+      <div class='tent'>
+        <div class="container">
+     
+          <nav id="main-nav">
+            <ul>
+              <li class="li-1"><a  href="#work-a"> RYAN UNRUH</a></li>
+              <!-- <li><a href="#header-home" class="current">Home</a></li>
+              <li><a href="#about">About</a></li> -->
+              <li class="li-2"><a href="#work-a">Work</a></li>
+              <!-- <li><a href="#contact">Contact</a></li> -->
+            </ul>
+          </nav>
+          <div class="header-content">
+            
+              <h1>
+                My name is Ryan Unruh & I'm a software
+                developer.
+              </h1>
+            
+              <div id="scroll">
+              
+                  <div class="chevron"></div>
+                  <div class="chevron"></div>
+                  <div class="chevron"></div>
+                
+              </div>
+
+          </div>
+       
+        </div>
+      </div>
+
+      
+    </header>
+    
+    
+    
+
+    <!-- Section A; info -->
+    <section id='about-a' class="text-center bg-dark py-3">
+      <div class="container">
+        <!-- <h2 class="section-title">BIO</h2> -->
+        
+        <div class="about-info">
+          <div>
+
+            <img src="img/about.jpg" alt="" class="bio-image">
+
+          </div>
+          <div class="bio">
+            
+            <h3>ABOUT</h3><br>
+            <h4>I’m a Software Developer specializing in React, Responsive web design, CSS, HTML, and Javascript. Experience creating complete web applications from scratch with backend API systems. I have a hunger for learning new things and am always trying to stretch my abilities.
+              <br><br>
+
+          <span>Web Technologies: React, CSS3, Express.js, HTML5, jQuery, Node.js, SQL.
+          <br> Programming Languages: JavaScript, and some familiarity with Python. </span></h4>
+                      
+          </div>
+      </div>
+    </section>
+
+    
+
+  
+
+   
+
+   
+
+
+    <!-- Section A: Specialize -->
+    <!-- <section id="home-a" class="text-center py-2 bg-dark">
+      <div class="container">
+        <h2 class="section-title">I specialize in <span class='mainChar'>_</span></h2>
+        
+        <div class="specials">
+          <div>
+            <i class="fas fa-desktop fa-2x"></i>
+            <h3>Concepting</h3>
+            <p>
+             The creative process is where I thrive. I love brain storming and creating idea boards. I'm a "strong oppinions held lightly" knind of guy. 
+            </p>
+          </div>
+          <div>
+            <i class="fas fa-object-ungroup fa-2x"></i>
+            <h3>Visual Design</h3>
+            <p>
+              From photography, creating posters in Illustrator, and building small UI applications- I have an eye for good design and take pleasure in arranging things to look beautiful to the eye.
+            </p>
+          </div>
+          <div>
+            <i class="fas fa-thumbs-up fa-2x"> </i>
+            <h3>Interaction</h3>
+            <p>
+              From my freelance career I have always worked directly with the client. This has taught me to be very communitive and set clear expectations as well as stick to deadlines. 
+            </p>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Section B: Stats -->
+    <section id="work-a" class="text-center py-4 bg-dark">
+      <div class="container">
+        <h2 class="section-title">PROJECTS:</h2>
+        
+        </button>
+       
+        <!-- <p class="lead">Check out some of my projects</p> -->
+        <div class="items">
+          <div onclick="openModal('myModal');currentSlide(1)" class="item">
+            <div class="item-image">
+              <img src="img/items/item1.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <h2 class="item-text-title">Photography Portfolio</h2>
+                <p class="item-text-catagory">squarespace</p>
+              </div>
+            </div>
+          </div>
+          
+          <div onclick="openModal('myModal2');currentSlide(1)"class="item">
+            <div class="item-image">
+              <img src="img/work/monsters/1.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <h2 class="item-text-title">Rolodex</h2>
+                <p class="item-text-catagory">React</p>
+              </div>
+            </div>
+          </div>
+          <div onclick="openModal('myModal3');currentSlide(1)" class="item">
+            <div class="item-image">
+              <img src="img/work/calorie/3.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <h2 class="item-text-title">Calorie Tracker</h2>
+                <p class="item-text-catagory">JavaScript</p>
+              </div>
+            </div>
+          </div>
+          <div class="item" onclick="openModal('myModal4');currentSlide(1)">
+            <div class="item-image">
+              <img src="img/work/github/1.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <h2 class="item-text-title">GitHub Finder</h2>
+                <p class="item-text-catagory">JavaScript / Bootstrap</p>
+              </div>
+            </div>
+          </div>
+          <div class="item" onclick="openModal('myModal5');currentSlide(1)" >
+            <div class="item-image">
+              <img src="img/work/chuckNoris/2.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <h2 class="item-text-title">Chuck Noris Joke Generator</h2>
+                <p class="item-text-catagory">JavaScript</p>
+              </div>
+            </div>
+          </div>
+          <div class="item" onclick="openModal('myModal6');currentSlide(1)">
+            <div class="item-image">
+              <img src="img/work/tictac/1.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <h2 class="item-text-title">Tic-Tac-Toe</h2>
+                <p class="item-text-catagory">JavaScript</p>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="item">
+            <div class="item-image">
+              <img src="img/items/item7.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <p class="item-text-catagory">Photography</p>
+                <h2 class="item-text-title">Dark Ponder</h2>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="img/items/item8.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <p class="item-text-catagory">Web App</p>
+                <h2 class="item-text-title">Restauraunt APP</h2>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <div class="item-image">
+              <img src="img/items/item9.png" alt="" />
+            </div>
+            <div class="item-text">
+              <div class="item-text-wrap">
+                <p class="item-text-catagory">Social Network Concept</p>
+                <h2 class="item-text-title">Friend feed</h2>
+              </div>
+            </div>
+          </div> -->
+        </div>
+
+        <!-- Modal 1 -->
+        <div id="myModal" class="modal">
+          <span class="close cursor" onclick="closeModal('myModal')">&times;</span>
+          
+          <div class="modal-content">
+                        
+            <div class="carousel-wrapper">
+              <span id="item-1"></span>
+              <span id="item-2"></span>
+              <span id="item-3"></span>
+              <span id="item-4"></span>
+              <span id="item-5"></span>
+
+              <div class="carousel-item item-1">
+              
+                <a class="arrow1 arrow-prev" href="#item-3"></a>
+                <a class="arrow1 arrow-next" href="#item-2"></a>
+              </div>
+              
+              <div class="carousel-item item-2">
+                
+                <a class="arrow1 arrow-prev" href="#item-1"></a>
+                <a class="arrow1 arrow-next" href="#item-3"></a>
+              </div>
+              
+              <div class="carousel-item item-3">
+               
+                <a class="arrow1 arrow-prev" href="#item-2"></a>
+                <a class="arrow1 arrow-next" href="#item-4"></a>
+              </div>
+              <div class="carousel-item item-4">
+               
+                <a class="arrow1 arrow-prev" href="#item-3"></a>
+                <a class="arrow1 arrow-next" href="#item-5"></a>
+              </div>
+              <div class="carousel-item item-5">
+               
+                <a class="arrow1 arrow-prev" href="#item-4"></a>
+                <a class="arrow1 arrow-next" href="#item-1"></a>
+              </div>
+            
+            </div>
+
+            <div class="projInfo">
+              <div>
+                <p>This is my portfolio website designed to desplay my film and photography work from during my time as a flim maker. Although it was made before I learnd to code, it still worth sharing. Made with squarespace.</p>
+                <a href="http://www.unruhmedia.com/" target='blank'><button class="btn-main">WEBSITE</button></a>
+                
+              </div>
+            </div>
+
+          
+
+          </div>
+        </div>
+        <!-- Modal 2 -->
+        <div id="myModal2" class="modal">
+          <span class="close cursor" onclick="closeModal('myModal2')">&times;</span>
+          <div class="modal-content">
+
+            <div class="carousel-wrapper">
+              <span id="Mitem-1"></span>
+              <span id="Mitem-2"></span>
+              
+
+              <div class="carousel-item Mitem-1">
+              
+                <a class="arrow1 arrow-prev" href="#Mitem-1"></a>
+                <a class="arrow1 arrow-next" href="#Mitem-2"></a>
+              </div>
+              
+              <div class="carousel-item Mitem-2">
+                
+                <a class="arrow1 arrow-prev" href="#Mitem-1"></a>
+                <a class="arrow1 arrow-next" href="#Mitem-1"></a>
+              </div>
+              
+            
+            
+            </div>
+
+            <div class="projInfo">
+              <div>
+                <p>This is a React project that fetches users from an API and displays their name and email.</p>
+                <a href="https://github.com/RyanUnruh/monsters-rolodex-React-" target='blank'><button class="btn-main">REPO</button></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- Modal 3 -->
+        <div id="myModal3" class="modal">
+          <span class="close cursor" onclick="closeModal('myModal3')">&times;</span>
+          <div class="modal-content">
+
+            <div class="carousel-wrapper">
+              <span id="Citem-1"></span>
+              <span id="Citem-2"></span>
+              <span id="Citem-3"></span>
+              <span id="Citem-4"></span>
+              
+
+              <div class="carousel-item Citem-1">
+              
+                <a class="arrow1 arrow-prev" href="#Citem-4"></a>
+                <a class="arrow1 arrow-next" href="#Citem-2"></a>
+              </div>
+              
+              <div class="carousel-item Citem-2">
+                
+                <a class="arrow1 arrow-prev" href="#Citem-1"></a>
+                <a class="arrow1 arrow-next" href="#Citem-3"></a>
+              </div>
+              
+              <div class="carousel-item Citem-3">
+               
+                <a class="arrow1 arrow-prev" href="#Citem-2"></a>
+                <a class="arrow1 arrow-next" href="#Citem-4"></a>
+              </div>
+              <div class="carousel-item Citem-4">
+               
+                <a class="arrow1 arrow-prev" href="#Citem-3"></a>
+                <a class="arrow1 arrow-next" href="#Citem-1"></a>
+              </div>
+             
+            
+            </div>
+
+            <div class="projInfo">
+              <div>
+                <p>This is my portfolio website designed to desplay my film and photography work from during my time as a flim maker. Although it was made before I learnd to code, it still worth sharing. Made with squarespace.</p>
+                <a href="https://github.com/RyanUnruh/CalorieTracker-JS" target='blank'><button class="btn-main">REPO</button></a>
+                <a href="https://fervent-heisenberg-7e8ce1.netlify.app/" target='blank'><button class="btn-main">DEMO</button></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Modal 4 -->
+        <div id="myModal4" class="modal">
+          <span class="close cursor" onclick="closeModal('myModal4')">&times;</span>
+          <div class="modal-content">
+
+            <div class="carousel-wrapper">
+              <span id="Gitem-1"></span>
+              <span id="Gitem-2"></span>
+              <span id="Gitem-3"></span>
+              
+              
+
+              <div class="carousel-item Gitem-1">
+              
+                <a class="arrow1 arrow-prev" href="#Gitem-3"></a>
+                <a class="arrow1 arrow-next" href="#Gitem-2"></a>
+              </div>
+              
+              <div class="carousel-item Gitem-2">
+                
+                <a class="arrow1 arrow-prev" href="#Gitem-1"></a>
+                <a class="arrow1 arrow-next" href="#Gitem-3"></a>
+              </div>
+              
+              <div class="carousel-item Gitem-3">
+               
+                <a class="arrow1 arrow-prev" href="#Gitem-2"></a>
+                <a class="arrow1 arrow-next" href="#Gitem-1"></a>
+              </div>
+          
+             
+            
+            </div>
+
+            <div class="projInfo">
+              <div>
+                <p>This is a Bootstrap 4 UI that connects to the Github API, using Async/ Await along with fetch API to access the user's Github account page along with a separate request to return users last 5 repositories. </p>
+                <a href="https://github.com/RyanUnruh/githubFinder-API-Project" target='blank'><button class="btn-main">REPO</button></a>
+                <a href="https://condescending-thompson-583ac8.netlify.app/" target='blank'><button class="btn-main">DEMO</button></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- Modal 5 -->
+        <div id="myModal5" class="modal">
+          <span class="close cursor" onclick="closeModal('myModal5')">&times;</span>
+          <div class="modal-content">
+
+            <div class="carousel-wrapper">
+              <span id="CNitem-1"></span>
+              <span id="CNitem-2"></span>
+              <span id="CNitem-3"></span>
+              
+              
+
+              <div class="carousel-item CNitem-1">
+              
+                <a class="arrow1 arrow-prev" href="#CNitem-3"></a>
+                <a class="arrow1 arrow-next" href="#CNitem-2"></a>
+              </div>
+              
+              <div class="carousel-item CNitem-2">
+                
+                <a class="arrow1 arrow-prev" href="#CNitem-1"></a>
+                <a class="arrow1 arrow-next" href="#CNitem-3"></a>
+              </div>
+              
+              <div class="carousel-item CNitem-3">
+               
+                <a class="arrow1 arrow-prev" href="#CNitem-2"></a>
+                <a class="arrow1 arrow-next" href="#CNitem-1"></a>
+              </div>
+          
+             
+            
+            </div>
+
+            <div class="projInfo">
+              <div>
+                <p>This is a Skeliton JS UI that connects to an API to return a number of random jokes</p>
+                <a href="https://github.com/RyanUnruh/ChuckNorris-API-JokeGenerator-JS" target='blank'><button class="btn-main">REPO</button></a>
+                <a href="https://infallible-dubinsky-087994.netlify.app/" target='blank'><button class="btn-main">DEMO</button></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- Modal 6 -->
+        <div id="myModal6" class="modal">
+          <span class="close cursor" onclick="closeModal('myModal6')">&times;</span>
+          <div class="modal-content">
+
+            <div class="carousel-wrapper">
+              <span id="Titem-1"></span>
+              <span id="Titem-2"></span>
+              <span id="Titem-3"></span>
+              
+              
+
+              <div class="carousel-item Titem-1">
+              
+                <a class="arrow1 arrow-prev" href="#Titem-3"></a>
+                <a class="arrow1 arrow-next" href="#Titem-2"></a>
+              </div>
+              
+              <div class="carousel-item Titem-2">
+                
+                <a class="arrow1 arrow-prev" href="#Titem-1"></a>
+                <a class="arrow1 arrow-next" href="#Titem-3"></a>
+              </div>
+              
+              <div class="carousel-item Titem-3">
+               
+                <a class="arrow1 arrow-prev" href="#Titem-2"></a>
+                <a class="arrow1 arrow-next" href="#Titem-1"></a>
+              </div>
+          
+             
+            
+            </div>
+
+            <div class="projInfo">
+              <div>
+                <p>This is one of my first projects that was so fun for me. It's made in pure JavaScript.</p>
+                <a href="https://github.com/RyanUnruh/JS-TicTacToe" target='blank'><button class="btn-main">REPO</button></a>
+                <a href="https://inspiring-bell-befb52.netlify.app/" target='blank'><button class="btn-main">DEMO</button></a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+          
+        <!-- END -->
+      </div>
+    </section>
+
+    <section id="about-d" class="bg-dark">
+    <div class="container">
+      <div class="testim">
+        <div class="wrap">
+          <span id="right-arrow" class="arrow right fa fa-chevron-right"></span>
+          <span id="left-arrow" class="arrow left fa fa-chevron-left"></span>
+          <ul id="testim-dots" class="dots">
+
+            <li class="dot active"></li>
+
+            <li class="dot"></li>
+
+            <li class="dot"></li>
+
+            <!-- <li class="dot"></li> -->
+
+            <!-- <li class="dot"></li> -->
+
+          </ul>
+          <div id="testim-content" class="cont">
+            <div class="active">
+              <div class="img">
+                <img
+                  src="./img/testimonials/person1.jpg"
+                  alt=""
+                />
+              </div>
+              <h2>Treg - NYC</h2>
+              <p>
+            " One of my favorite people. Great drive and passion for everything he does. I'm always trying to find a way to work with him again. " 
+              </p>
+            </div>
+
+            <div>
+              <div class="img">
+                <img
+                  src="./img/testimonials/person2.jpg"
+                  alt=""
+                />
+              </div>
+              <h2>Jermey - NYC</h2>
+              <p>
+                 "I love working with Ryan. The colaboration process is always a great expeiance."<br><br>
+              </p>
+            </div>
+
+            <div>
+              <div class="img">
+                <img
+                  src="./img/testimonials/person3.jpg"
+                  alt=""
+                />
+              </div>
+              <h2>Stephen - BAMA</h2>
+              <p>
+                "Ryan is a strong team member who cares about people and doing good work." <br><br>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> 
+  </section>
+    
+     
+
+    <!-- Contact -->
+    <div id="contact" class="pimg3">
+        <div id='contact-info'>
+          <div class="ask">
+            <p>Need a driven developer to join your team?</p>
+          </div>
+          <div class="go">
+            
+            <a href="mailto:unruhmedia@gmail.com?subject=Hello!"><h2>LET'S TALK
+            </h2></a>
+            
+          </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer id="main-footer">
+      <div class="footer-content container">
+        <div class="social">
+            <a href="https://github.com/RyanUnruh" target="_blank"
+            ><i class="fab gh fa-2x fa-github"></i
+          >
+        </a>
+          <a href="https://www.linkedin.com/in/ryan-unruh/" target="_blank"
+            ><i class="fab lnk fa-2x fa-linkedin"></i
+          ></a>
+          <a href="https://www.instagram.com/unruhmedia/" target="_blank"
+            ><i class="fab ins fa-2x fa-instagram"></i
+          ></a>
+        
+        </div>
+      </div>
+    </footer>
+
+
+    <script src="./js/app.js"></script>
+    <!-- <script src="./js/modal.js"></script> -->
+        
+  </body>
+</html>
